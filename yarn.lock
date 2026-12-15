@@ -5260,7 +5260,7 @@ __metadata:
     "@adobe/gatsby-theme-aio": 4.14.18
     axios: 0.30.0
     gatsby: 4.22.0
-    react: 19.0.0
+    react: 19.3.1
     react-dom: 17.0.2
     remark-cli: ^12.0.1
     remark-validate-links: ^13.0.2
@@ -17011,10 +17011,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react@npm:19.0.0":
-  version: 19.0.0
-  resolution: "react@npm:19.0.0"
-  checksum: 86de15d85b2465feb40297a90319c325cb07cf27191a361d47bcfe8c6126c973d660125aa67b8f4cbbe39f15a2f32efd0c814e98196d8e5b68c567ba40a399c6
+"react@npm:19.3.1":
+  version: 19.3.1
+  resolution: "react@npm:19.3.1"
+  checksum: 08dc4ff4bf67184da3bc91ec89a03e6526479400270f7bbfd79b4ef36245a341a0861d0ce5e31443b6b9d17dd1006d95555e5d1ebf0c53a5f529947dc3c74dfb
   languageName: node
   linkType: hard
 
